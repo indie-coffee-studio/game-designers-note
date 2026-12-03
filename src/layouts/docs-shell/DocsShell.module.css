@@ -35,7 +35,7 @@
   position: fixed;
   top: var(--size-header);
   bottom: 0;
-  left: max(0px, calc((100vw - var(--width-max)) / 2));
+  left: 0;
   z-index: var(--z-sidebar);
   transform: translateX(0);
   transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
@@ -54,9 +54,9 @@
 
 .mainPane {
   flex: 1;
-  margin-left: max(var(--width-sidebar), calc(var(--width-sidebar) + (100vw - var(--width-max)) / 2));
+  margin-left: var(--width-sidebar);
   overflow-y: auto;
-  padding: 44px var(--space-4xl) 80px var(--space-5xl);
+  padding: 44px clamp(24px, 4vw, 72px) 80px clamp(24px, 4vw, 72px);
   font-family: var(--font-serif);
 }
 
@@ -70,7 +70,8 @@
   display: flex;
   align-items: flex-start;
   gap: 36px;
-  max-width: calc(var(--width-reading) + 280px);
+  justify-content: space-between;
+  width: 100%;
 }
 
 .readingColumn {
@@ -80,7 +81,7 @@
 }
 
 .tocPane {
-  width: 244px;
+  width: 260px;
   flex-shrink: 0;
   position: sticky;
   top: 8px;

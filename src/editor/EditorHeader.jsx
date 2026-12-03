@@ -1,12 +1,13 @@
 import { idToPath } from '@/config/nav.js';
+import { Icon } from '@/components/Icon.jsx';
 import styles from './EditorHeader.module.css';
 
 export function EditorHeader({ isDirty, onSaveNav, pageId }) {
   return (
     <header className={styles.header}>
       <div className={styles.brand}>
-        <span className={styles.icon}>OK</span>
-        <span className={styles.title}>Editor</span>
+        <Icon name="clone" className={styles.icon} />
+        <span className={styles.title}>Game Design Brew Log</span>
         {isDirty && <span className={styles.dirty}>Unsaved</span>}
       </div>
       <div className={styles.actions}>

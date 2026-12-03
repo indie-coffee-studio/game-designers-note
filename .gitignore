@@ -28,3 +28,6 @@ docs/server
 *.njsproj
 *.sln
 *.sw?
+
+# Electron build artifacts
+release/

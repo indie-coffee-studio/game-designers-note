@@ -1,10 +1,10 @@
 .navTree {
   display: flex;
   flex-direction: column;
-  width: 280px;
-  min-width: 200px;
-  border-right: 1px solid #e0ddd8;
-  background: #f5f3ef;
+  width: var(--width-sidebar);
+  min-width: var(--width-sidebar);
+  border-right: 1px solid var(--color-border);
+  background: var(--color-bg);
   height: 100%;
   overflow: hidden;
 }
@@ -14,7 +14,7 @@
   align-items: center;
   justify-content: space-between;
   padding: 10px 12px;
-  border-bottom: 1px solid #e0ddd8;
+  border-bottom: 1px solid var(--color-border);
   flex-shrink: 0;
 }
 
@@ -40,7 +40,7 @@
   line-height: 1;
   color: #555;
 }
-.newPageBtn:hover { background: #e8e5e0; }
+.newPageBtn:hover { background: var(--color-accent-bg); }
 
 .treeBody {
   flex: 1;
@@ -71,9 +71,9 @@
   margin: 0 4px;
 }
 
-.row:hover { background: #ece9e4; }
+.row:hover { background: var(--color-accent-bg); }
 
-.selected .row { background: #e8e5e0; }
+.selected .row { background: var(--color-accent-bg); }
 
 .handle {
   color: #bbb;
@@ -98,7 +98,7 @@
 
 .label {
   font-size: 13px;
-  color: #2a2824;
+  color: var(--color-text);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -138,7 +138,7 @@
   border-radius: 4px;
   font-size: 13px;
   cursor: pointer;
-  color: #2a2824;
+  color: var(--color-text);
 }
 .contextMenu button:hover { background: #f0ede8; }
 .danger { color: #c04040 !important; }
